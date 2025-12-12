@@ -1,0 +1,16 @@
+{
+  "roll": "23R01A05J1",
+  "name": "Rahul",
+  "timestamp": "2025-11-17 02:10:47",
+  "metrics": {
+    "ssim": 1.0,
+    "forgery_percent": 0.0,
+    "deepfake_score": 0.0
+  },
+  "files": {
+    "pdf": "report_23R01A05J1_20251117_021047.pdf",
+    "json": "report_23R01A05J1_20251117_021047.json",
+    "heatmap": "/reports/heat_1763325647.218252.png",
+    "outline": "/reports/marked_1763325647.218252.png"
+  }
+}

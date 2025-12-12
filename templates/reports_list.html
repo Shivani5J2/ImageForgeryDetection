@@ -1,0 +1,43 @@
+{% extends 'layout_base.html' %}
+{% block content %}
+
+<h3 class="mb-3">Forgery Reports</h3>
+
+{% if reports %}
+  <div class="list-group">
+    {% for r in reports %}
+      <div class="list-group-item d-flex justify-content-between align-items-center">
+
+        <div>
+          <strong>{{ r.name }}</strong><br>
+          <small class="text-muted">
+            Size: {{ r.size_kb }} KB — Modified: {{ r.mtime }}
+          </small>
+        </div>
+
+        <div class="btn-group">
+
+          <a class="btn btn-sm btn-outline-primary"
+             href="{{ url_for('view_report', fname=r.name) }}"
+             target="_blank">View</a>
+
+          <a class="btn btn-sm btn-outline-success"
+             href="{{ url_for('download_report', fname=r.name) }}">
+             Download</a>
+
+          <form method="POST"
+                action="{{ url_for('delete_report', fname=r.name) }}"
+                onsubmit="return confirm('Delete {{ r.name }}?');">
+            <button class="btn btn-sm btn-outline-danger">Delete</button>
+          </form>
+
+        </div>
+
+      </div>
+    {% endfor %}
+  </div>
+{% else %}
+  <p>No reports found.</p>
+{% endif %}
+
+{% endblock %}

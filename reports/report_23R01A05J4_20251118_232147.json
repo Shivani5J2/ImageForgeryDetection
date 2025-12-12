@@ -1,0 +1,16 @@
+{
+  "roll": "23R01A05J4",
+  "name": "Bhanu Teja",
+  "timestamp": "2025-11-18 23:21:47",
+  "metrics": {
+    "ssim": 0.8276004177705578,
+    "forgery_percent": 17.239958222944217,
+    "deepfake_score": 0.0
+  },
+  "files": {
+    "pdf": "report_23R01A05J4_20251118_232147.pdf",
+    "json": "report_23R01A05J4_20251118_232147.json",
+    "heatmap": "/reports/heat_1763488307.445631.png",
+    "outline": "/reports/marked_1763488307.445631.png"
+  }
+}

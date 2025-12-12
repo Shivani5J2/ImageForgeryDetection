@@ -1,0 +1,24 @@
+{% extends 'layout_base.html' %}
+{% block content %}
+
+<h2 class="h4 mb-3">Live Face Verification</h2>
+
+<div class="mb-3">
+  <label>Enter Roll Number:</label>
+  <input id="roll_no" class="form-control" placeholder="Roll Number" />
+</div>
+
+<div class="text-center mb-3">
+  <video id="video" autoplay playsinline width="480" height="360"
+         style="border-radius:10px; box-shadow:0 0 6px #aaa;"></video>
+</div>
+
+<div class="text-center">
+  <button id="captureBtn" class="btn btn-primary">Verify Live Face</button>
+</div>
+
+<h4 id="resultBox" class="text-center mt-3"></h4>
+
+<script src="/static/js/facecam.js"></script>
+
+{% endblock %}

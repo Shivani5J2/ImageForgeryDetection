@@ -1,0 +1,26 @@
+{% extends 'layout_base.html' %}
+{% block content %}
+<h2 class="h5 mb-3">Detect Forgery (Upload altered image)</h2>
+
+<form method="post" enctype="multipart/form-data" class="row g-3">
+  <div class="col-md-6">
+    <label class="form-label">Select Student</label>
+    <select name="roll_no" class="form-select" required>
+      <option value="">-- Select --</option>
+      {% for roll, s in students.items() %}
+        <option value="{{ roll }}">{{ s.name }} — {{ roll }}</option>
+      {% endfor %}
+    </select>
+  </div>
+
+  <div class="col-md-6">
+    <label class="form-label">Altered Image</label>
+    <input type="file" name="altered_image" accept="image/*" class="form-control" required>
+  </div>
+
+  <div class="col-12">
+    <button class="btn btn-success">Detect</button>
+    <a href="/" class="btn btn-secondary ms-2">Home</a>
+  </div>
+</form>
+{% endblock %}

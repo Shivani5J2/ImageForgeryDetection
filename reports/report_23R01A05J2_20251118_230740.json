@@ -1,0 +1,16 @@
+{
+  "roll": "23R01A05J2",
+  "name": "Shivani",
+  "timestamp": "2025-11-18 23:07:40",
+  "metrics": {
+    "ssim": 0.6786671924708944,
+    "forgery_percent": 32.133280752910565,
+    "deepfake_score": 0.0
+  },
+  "files": {
+    "pdf": "report_23R01A05J2_20251118_230740.pdf",
+    "json": "report_23R01A05J2_20251118_230740.json",
+    "heatmap": "/reports/heat_1763487460.222304.png",
+    "outline": "/reports/marked_1763487460.222304.png"
+  }
+}

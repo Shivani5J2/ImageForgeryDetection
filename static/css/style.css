@@ -1,0 +1,82 @@
+/* ---------------------------
+   GLOBAL PAGE STYLING
+---------------------------- */
+
+body {
+    background: #f5f7fa;
+}
+
+/* Navbar Shadow Fix */
+.navbar {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.08) !important;
+}
+
+/* ---------------------------
+   CARDS & COMPONENTS
+---------------------------- */
+
+.card {
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Better input look */
+.form-control, .form-select {
+    border-radius: 8px;
+}
+
+.btn {
+    border-radius: 8px !important;
+}
+
+/* ---------------------------
+   FACE CAM PAGE
+---------------------------- */
+
+#video {
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+
+/* Result box */
+#result {
+    font-size: 18px;
+    padding: 10px;
+}
+
+/* Success & error animations */
+#result span {
+    animation: fadeIn 0.4s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(4px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------------------------
+   DASHBOARD TABLE
+---------------------------- */
+
+table.table {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+table.table thead {
+    background: #e9ecef;
+}
+
+.table tbody tr:hover {
+    background: #f8f9fa;
+}
+
+/* QR Code Modal */
+.modal-content {
+    border-radius: 12px;
+}
+
+/* Reports list */
+.list-group-item {
+    border-radius: 6px !important;
+}

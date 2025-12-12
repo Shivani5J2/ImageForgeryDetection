@@ -1,0 +1,16 @@
+{
+  "roll": "23R01A05J1",
+  "name": "surya",
+  "timestamp": "2025-11-19 00:05:18",
+  "metrics": {
+    "ssim": 0.38082887976314644,
+    "forgery_percent": 61.91711202368535,
+    "deepfake_score": 0.0
+  },
+  "files": {
+    "pdf": "report_23R01A05J1_20251119_000518.pdf",
+    "json": "report_23R01A05J1_20251119_000518.json",
+    "heatmap": "/reports/heat_1763490918.012132.png",
+    "outline": "/reports/marked_1763490918.012132.png"
+  }
+}

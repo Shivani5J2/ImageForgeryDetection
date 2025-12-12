@@ -1,0 +1,16 @@
+{
+  "roll": "23R01A05J6",
+  "name": "Sathish",
+  "timestamp": "2025-11-19 12:54:00",
+  "metrics": {
+    "ssim": 0.6073097973867422,
+    "forgery_percent": 39.269020261325785,
+    "deepfake_score": 0.0
+  },
+  "files": {
+    "pdf": "report_23R01A05J6_20251119_125400.pdf",
+    "json": "report_23R01A05J6_20251119_125400.json",
+    "heatmap": "/reports/heat_1763537039.800157.png",
+    "outline": "/reports/marked_1763537039.800157.png"
+  }
+}

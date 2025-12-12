@@ -1,0 +1,16 @@
+{
+  "roll": "23R01A05J5",
+  "name": "Sravanthi",
+  "timestamp": "2025-12-12 11:48:25",
+  "metrics": {
+    "ssim": 0.44842533618050356,
+    "forgery_percent": 55.15746638194965,
+    "deepfake_score": 0.0
+  },
+  "files": {
+    "pdf": "report_23R01A05J5_20251212_114825.pdf",
+    "json": "report_23R01A05J5_20251212_114825.json",
+    "heatmap": "/reports/heat_1765520305.121037.png",
+    "outline": "/reports/marked_1765520305.121037.png"
+  }
+}

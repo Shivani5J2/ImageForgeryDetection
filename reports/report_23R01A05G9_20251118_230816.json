@@ -1,0 +1,16 @@
+{
+  "roll": "23R01A05G9",
+  "name": "Mythili",
+  "timestamp": "2025-11-18 23:08:16",
+  "metrics": {
+    "ssim": 0.7082600423678139,
+    "forgery_percent": 29.173995763218606,
+    "deepfake_score": 0.0
+  },
+  "files": {
+    "pdf": "report_23R01A05G9_20251118_230816.pdf",
+    "json": "report_23R01A05G9_20251118_230816.json",
+    "heatmap": "/reports/heat_1763487496.559764.png",
+    "outline": "/reports/marked_1763487496.559764.png"
+  }
+}

@@ -1,0 +1,10 @@
+flask
+opencv-python
+numpy
+scikit-image
+gunicorn
+Pillow
+reportlab
+dlib==19.24.2
+face_recognition
+click

@@ -1,0 +1,19 @@
+{
+  "report_id": "report_23R01A05J1_20251117_014547",
+  "roll": "23R01A05J1",
+  "name": "surya",
+  "timestamp": "2025-11-17 01:45:47",
+  "files": {
+    "pdf": "report_23R01A05J1_20251117_014547.pdf",
+    "json": "report_23R01A05J1_20251117_014547.json",
+    "original": "static/students\\23R01A05J1.jpg",
+    "altered": "static/uploads\\altered.jpg",
+    "heatmap": "/reports/heat_1763324147.683458.png",
+    "outline": "/reports/marked_1763324147.642762.png"
+  },
+  "metrics": {
+    "ssim": 0.7080472409406511,
+    "forgery_percent": 29.195275905934892,
+    "deepfake_score": 0.0
+  }
+}

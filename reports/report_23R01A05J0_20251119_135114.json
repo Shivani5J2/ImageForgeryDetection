@@ -1,0 +1,16 @@
+{
+  "roll": "23R01A05J0",
+  "name": "Bhavani",
+  "timestamp": "2025-11-19 13:51:14",
+  "metrics": {
+    "ssim": 0.7260448159849074,
+    "forgery_percent": 27.395518401509257,
+    "deepfake_score": 0.0
+  },
+  "files": {
+    "pdf": "report_23R01A05J0_20251119_135114.pdf",
+    "json": "report_23R01A05J0_20251119_135114.json",
+    "heatmap": "/reports/heat_1763540473.750612.png",
+    "outline": "/reports/marked_1763540473.750612.png"
+  }
+}

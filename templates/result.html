@@ -1,0 +1,36 @@
+{% extends 'layout_base.html' %}
+{% block content %}
+<h2 class="h5">Detection Result</h2>
+
+<div class="alert {{ 'alert-danger' if 'Forgery' in result else 'alert-success' }}">
+  <strong>{{ result }}</strong>
+</div>
+
+<div class="mb-3">
+  <span class="me-3"><strong>SSIM:</strong> {{ ssim }}</span>
+  <span><strong>Forgery %:</strong> <span class="{{ 'text-danger' if forgery>=10 else 'text-success' }}">{{ forgery }}%</span></span>
+</div>
+
+<div class="row g-3">
+  <div class="col-md-6">
+    <div class="card p-2">
+      <h6 class="mb-2">Heatmap</h6>
+      <img src="{{ heat }}" class="img-fluid">
+    </div>
+  </div>
+
+  <div class="col-md-6">
+    <div class="card p-2">
+      <h6 class="mb-2">Difference Outline</h6>
+  <img src="{{ outline }}" class="img-fluid">
+    </div>
+  </div>
+</div>
+
+<div class="mt-4">
+  {% if pdf %}
+    <a href="/{{ pdf }}" class="btn btn-success" download>📄 Download PDF Report</a>
+  {% endif %}
+  <a href="/" class="btn btn-secondary ms-2">Home</a>
+</div>
+{% endblock %}
